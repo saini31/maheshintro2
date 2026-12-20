@@ -1,0 +1,155 @@
+export const profile = {
+  name: "Mahesh Saini",
+  role: "Full Stack Developer",
+  focus: "Backend Engineer",
+  experience: "2.5 years",
+  resume:
+    "https://drive.google.com/file/d/1xliBjflOWiPGvJhWwXp44ux9SUlm2Mxx/view?usp=drive_link",
+  email: "hindumahesh3@gmail.com",
+  phone: "+91 9024100955",
+  tel: "tel:+919024100955",
+  linkedin: "https://www.linkedin.com/in/mahesh-saini-4498b621a/",
+  github: "https://github.com/saini31",
+  whatsapp:
+    "https://wa.me/919024100955?text=Hello%2C%20I%27m%20interested%20in%20development%20services.",
+  about:
+    "Full Stack Developer building modern, responsive web applications. Backend with Laravel, Node.js and PHP; frontend with HTML, CSS, JavaScript and Bootstrap.",
+};
+
+export const navLinks = [
+  { id: "home", label: "home" },
+  { id: "about", label: "about" },
+  { id: "journey", label: "journey" },
+  { id: "skills", label: "stack" },
+  { id: "projects", label: "projects" },
+  { id: "contact", label: "contact" },
+];
+
+export const journey = [
+  {
+    hash: "a7f3e91",
+    title: "Software Developer",
+    org: "Kriscent Techno Hub Pvt. Ltd.",
+    period: "Aug 2025 – Present",
+    branch: "main",
+    current: true,
+    desc: "Core PHP & Laravel, MVC architecture, REST APIs, secure payment gateway integrations, bug fixing and performance optimization.",
+  },
+  {
+    hash: "5c2d0b4",
+    title: "Junior Backend Developer",
+    org: "Synilogic Tech Pvt. Ltd.",
+    period: "Feb 2024 – Aug 2025",
+    desc: "PHP & Laravel development, API optimization and work on production systems.",
+  },
+  {
+    hash: "3e8a17c",
+    title: "DSA in Java",
+    org: "Coding Shuttle",
+    period: "Jul 2023 – Jan 2024",
+    desc: "Data structures and algorithms in Java.",
+  },
+  {
+    hash: "9b41d6f",
+    title: "Full-Stack Web Development",
+    org: "VGT Software Development & Training, Kota",
+    period: "Jun 2022 – Oct 2022",
+    desc: "Core PHP, HTML, CSS, JavaScript and Bootstrap.",
+  },
+  {
+    hash: "1d07c85",
+    title: "B.Tech – Computer Science & Engineering",
+    org: "Government Engineering College Baran (RTU, Kota)",
+    period: "2019 – 2023",
+    desc: "Bachelor of Technology in Computer Science & Engineering.",
+  },
+];
+
+export const skills = [
+  { group: "languages", items: ["C", "Java (Core)", "JavaScript", "PHP"] },
+  { group: "frameworks", items: ["Laravel", "Node.js", "API Development"] },
+  { group: "database", items: ["MySQL"] },
+  { group: "tools", items: ["Git", "Postman", "VS Code"] },
+];
+
+export const projects = [
+  {
+    slug: "ferranza-ev",
+    company: "Kriscent Techno Hub",
+    title: "Ferranza EV",
+    desc: "Dealer-focused e-commerce platform for EV scooters and spare parts with inventory management, purchasing and order management.",
+    link: "https://ferranzaev.in/",
+    linkLabel: "Live",
+    img: "/img/shot4.jpeg",
+    tags: ["Laravel", "E-commerce", "Inventory"],
+  },
+  {
+    slug: "divinetouch",
+    company: "Kriscent Techno Hub",
+    title: "DivineTouch",
+    desc: "LMS & consulting platform: book purchase e-commerce, course enrollment, certification flow and consultation booking.",
+    link: "https://divinetouch.info/",
+    linkLabel: "Live",
+    img: "/img/shot5.jpeg",
+    tags: ["Laravel", "LMS", "Booking"],
+  },
+  {
+    slug: "namenamology",
+    company: "Synilogic Tech",
+    title: "Namenamology",
+    desc: "Name generator platform with advanced filters. 70–80% contribution as Backend Developer.",
+    link: "https://namenamology.com/",
+    linkLabel: "Live",
+    img: "/img/shot1.webp",
+    tags: ["PHP", "Laravel", "Search & Filters"],
+  },
+  {
+    slug: "astrology",
+    company: "Synilogic Tech",
+    title: "Astrology",
+    desc: "Astrology platform with PayPal and other payment gateway integrations.",
+    link: "https://astro.synilogictech.com/",
+    linkLabel: "Live",
+    img: "/img/shot2.webp",
+    tags: ["Laravel", "PayPal", "Payments"],
+  },
+  {
+    slug: "krijuna-research",
+    company: "Synilogic Tech",
+    title: "Krijuna & Research",
+    desc: "Stock market research and analytics platform with PhonePe, Razorpay and other payment gateways.",
+    link: "https://krijuna.com/",
+    linkLabel: "Live",
+    img: "/img/shot3.webp",
+    tags: ["Laravel", "Razorpay", "PhonePe"],
+  },
+  {
+    slug: "aiastro",
+    company: "Synilogic Tech",
+    title: "AiAstro",
+    desc: "AI astrologer services platform; built the APIs powering the AI astrologers.",
+    link: null,
+    img: "https://github.com/user-attachments/assets/47de6a3e-1d97-44b2-9f29-5e2a8be74c8a",
+    tags: ["REST API", "AI", "Laravel"],
+  },
+  {
+    slug: "easykart",
+    company: "Personal",
+    title: "EasyKart",
+    desc: "Single-vendor e-commerce application with an admin dashboard.",
+    link: "https://github.com/saini31/easykart_ecommerce_laravel.git",
+    linkLabel: "GitHub",
+    img: "https://github.com/user-attachments/assets/db2136d3-6f00-48ef-98f5-f37410b1d70e",
+    tags: ["Laravel", "MySQL", "Admin Panel"],
+  },
+  {
+    slug: "medfinder",
+    company: "Personal",
+    title: "Medfinder",
+    desc: "Medicine availability search platform where medical stores can register.",
+    link: "https://github.com/saini31/MED_FINDER.git",
+    linkLabel: "GitHub",
+    img: "https://github.com/saini31/MED_FINDER/assets/90542901/a20b598b-1a83-46af-92bb-853612c9d535",
+    tags: ["PHP", "MySQL", "Search"],
+  },
+];

@@ -147,9 +147,9 @@ export const projects = [
     company: "Personal",
     title: "Medfinder",
     desc: "Medicine availability search platform where medical stores can register.",
-    link: "https://github.com/saini31/MED_FINDER.git",
-    linkLabel: "GitHub",
-    img: "https://github.com/saini31/MED_FINDER/assets/90542901/a20b598b-1a83-46af-92bb-853612c9d535",
+    link: "https://medfinder.great-site.net/",
+    linkLabel: "null",
+    img: "/img/shot6.jpeg",
     tags: ["PHP", "MySQL", "Search"],
   },
 ];
